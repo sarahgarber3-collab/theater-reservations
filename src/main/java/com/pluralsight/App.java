@@ -15,7 +15,7 @@ public class App {
         System.out.print("Please enter the date you will be coming (MM/dd/yyy): ");
         String date = scan.nextLine();
 
-        System.out.println("How many tickets would you like: ");
+        System.out.print("How many tickets would you like: ");
         int tickets = scan.nextInt();
 
         String[] nameParts = name.trim().split(" ");
@@ -24,6 +24,11 @@ public class App {
 
         DateTimeFormatter show = DateTimeFormatter.ofPattern("MM/dd/yyyy");
         LocalDate formattedDate =LocalDate.parse(date, show);
+
+        if (tickets== 1) {
+            System.out.println("Ticket: ");
+
+        }
 
 
 
