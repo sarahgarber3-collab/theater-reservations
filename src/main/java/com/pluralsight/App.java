@@ -12,7 +12,7 @@ public class App {
         System.out.print("Please enter your full name: ");
         String name = scan.nextLine();
 
-        System.out.print("Please enter the date you will be coming (MM/dd/yyy): ");
+        System.out.print("Please enter the date you will be coming (MM/dd/yyyy): ");
         String date = scan.nextLine();
 
         System.out.print("How many tickets would you like: ");
@@ -26,8 +26,11 @@ public class App {
         LocalDate formattedDate =LocalDate.parse(date, show);
 
         if (tickets== 1) {
-            System.out.println("Ticket: ");
+            System.out.println(tickets + " Ticket reserved for " + formattedDate + " under " + lastName + ", " + firstName );
 
+        }
+        else {
+            System.out.println(tickets + " Tickets reserved for " + formattedDate + " under " + lastName + ", " + firstName );
         }
 
 
